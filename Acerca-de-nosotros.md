@@ -25,3 +25,9 @@ Soy ingeniero de sistemas, actualmente curso noveno semestre con énfasis en con
 * javascript
 * PHP
 * c# y ahora me encuentro aprendiendo kotlin para Android studio.
+
+## Juan David Ocampo
+
+actualmente estoy cursando 10mo semestre de la carrera ingeniería de sistemas, tengo énfasis en construcción de software y sistemas de información. Tengo experiencia en construcción de aplicaciones móviles y web en diversos lenguajes y entornos de programación, en un futuro quisiera especializarme en la analítica y minería de datos.
+
+## Diego Mateus
