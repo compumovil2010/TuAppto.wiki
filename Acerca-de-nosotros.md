@@ -14,3 +14,14 @@ Soy ingeniero de Sistemas de la Pontificia Universidad Javeriana, actualmente cu
 * Adobe Animate 
 * Adobe Ilustrator
 * Adobe Premiere 
+
+##Pablo Veintemilla 
+
+Soy ingeniero de sistemas, actualmente curso noveno semestre con énfasis en construcción de software. Siento interés en la construcción de aplicaciones móviles y considero que tengo perfil para arquitectura. Los lenguajes de programación que se son: 
+* C 
+* C++ 
+* Java 
+* python
+* javascript
+* PHP
+* c# y ahora me encuentro aprendiendo kotlin para Android studio.
