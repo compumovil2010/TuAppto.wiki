@@ -32,3 +32,10 @@ actualmente estoy cursando 10 semestre de la carrera ingeniería de sistemas, te
 
 ## Diego Mateus
 ![](https://avatars1.githubusercontent.com/u/36669626?s=150&v=4)
+
+actualmente estoy cursando noveno semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana. Actualmente estoy completando el énfasis de construcción de software. Tengo experiencia en desarrollo de aplicaciones móviles en Android nativo, también en desarrollo de páginas web en Javascript. Los lenguajes de porgramacion de los cuales tengo más familiaridad son: 
+* C
+* C++
+* Java
+* Javascript 
+* R
