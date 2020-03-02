@@ -1,4 +1,4 @@
-# Hola! Bienvenido a la Wiki
+# Hola! Bienvenido a la Wiki de TuAppto
 
 Para saber más sobre nosotros, haz click [aquí](https://github.com/compumovil2010/TuAppto/wiki/Acerca-de-nosotros
 ).
