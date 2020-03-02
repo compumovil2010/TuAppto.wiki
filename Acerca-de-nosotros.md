@@ -31,4 +31,4 @@ Soy ingeniero de sistemas, actualmente curso noveno semestre con énfasis en con
 actualmente estoy cursando 10mo semestre de la carrera ingeniería de sistemas, tengo énfasis en construcción de software y sistemas de información. Tengo experiencia en construcción de aplicaciones móviles y web en diversos lenguajes y entornos de programación, en un futuro quisiera especializarme en la analítica y minería de datos.
 
 ## Diego Mateus
-![](https://avatars3.githubusercontent.com/u/36669626?s=400&v=4)
+![](https://avatars1.githubusercontent.com/u/36669626?s=400&v=4)
