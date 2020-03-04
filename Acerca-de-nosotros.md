@@ -28,6 +28,7 @@ Soy ingeniero de sistemas, actualmente curso noveno semestre con énfasis en con
 * c# y ahora me encuentro aprendiendo kotlin para Android studio.
 
 ## Juan David Ocampo
+![](https://avatars1.githubusercontent.com/u/42414259?s=150&v=4)
 
 actualmente estoy cursando 10 semestre de la carrera ingeniería de sistemas, tengo énfasis en construcción de software y sistemas de información. Tengo experiencia en construcción de aplicaciones móviles y web en diversos lenguajes y entornos de programación, en un futuro quisiera especializarme en la analítica y minería de datos. Además de esto tengo habilidades en desarrollo y diseño de sistemas de software en varios lenguajes de programación, además de esto me destaco por ser una persona autodidacta con rápido aprendizaje que actualiza sus conocimientos o adquiere nuevos en caso de que sean necesarios, he realizado cursos adicionales en idiomas principalmente el inglés, sistemas de automatización, controles y seguridad informática, programación web, entre otros.
 
