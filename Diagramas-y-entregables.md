@@ -8,3 +8,11 @@
 
 ## Mockups.
 ### Cliente
+![Cliente1](https://github.com/compumovil2010/TuAppto/blob/Lemus-Imagenes/Imagenes/Cliente1.PNG)
+![Cliente2](https://github.com/compumovil2010/TuAppto/blob/Lemus-Imagenes/Imagenes/Cliente2.PNG)
+![Cliente3](https://github.com/compumovil2010/TuAppto/blob/Lemus-Imagenes/Imagenes/Cliente3.PNG)
+
+### Propietario
+![Propietario1](https://github.com/compumovil2010/TuAppto/blob/Lemus-Imagenes/Imagenes/Propietario1.PNG)
+![Propietario2](https://github.com/compumovil2010/TuAppto/blob/Lemus-Imagenes/Imagenes/Propietario2.PNG)
+![Propietario3](https://github.com/compumovil2010/TuAppto/blob/Lemus-Imagenes/Imagenes/Propietario3.PNG)
