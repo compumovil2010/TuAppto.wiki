@@ -10,4 +10,4 @@ A continuación encontrara links para profundizar:
 Para saber más sobre nosotros, haz click [aquí](https://github.com/compumovil2010/TuAppto/wiki/Acerca-de-nosotros
 ).
 
-Para ver los diagramas y entregables del proyecto, haz click [aquí]().
+Para ver los diagramas y entregables del proyecto, haz click [aquí](https://github.com/compumovil2010/TuAppto/wiki/Diagramas-y-entregables).
