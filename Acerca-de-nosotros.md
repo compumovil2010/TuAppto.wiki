@@ -16,6 +16,7 @@ Soy ingeniero de Sistemas de la Pontificia Universidad Javeriana, actualmente cu
 * Adobe Premiere 
 
 ## Pablo Veintemilla 
+![](https://avatars1.githubusercontent.com/u/19484935?s=150&v=4)
 
 Soy ingeniero de sistemas, actualmente curso noveno semestre con énfasis en construcción de software. Siento interés en la construcción de aplicaciones móviles y considero que tengo perfil para arquitectura. Los lenguajes de programación que se son: 
 * C 
